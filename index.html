@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portafolio de Luis Miguel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="estilos.css" rel="stylesheet" />
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- Encabezado -->
+  <header class="bg-white shadow-md py-6">
+    <p class="text-center font-bold text-2xl">
+      Portafolio de <span class="text-blue-500">Luis Miguel</span>
+    </p>
+    <nav class="flex flex-col gap-2 items-center mt-4 md:flex-row justify-center">
+      <a href="#" class="hover:text-blue-600">Inicio</a>
+      <a href="#sobre-mi" class="hover:text-blue-600">Sobre mí</a>
+      <a href="#proyectos" class="hover:text-blue-600">Proyectos</a>
+      <a href="#contacto" class="hover:text-blue-600">Contacto</a>
+      <a href="#pie" class="hover:text-blue-600">Redes</a>
+    </nav>
+  </header>
+
+  <!-- Sección personal -->
+  <section id="sobre-mi" class="text-center mt-10">
+    <h2 id="luis" class="font-bold text-xl">Luis Miguel Hidalgo Polanco</h2>
+    <div class="flex flex-col md:flex-row justify-center items-center mt-10 gap-10 px-4">
+      <div>
+        <img class="w-[300px] rounded-lg shadow-lg" src="622c7f74c2ed-gettyimages-2161057971.avif" alt="Luis Miguel Hidalgo Polanco"/>
+      </div>
+      <div class="flex flex-col items-center gap-5 shadow-lg w-[400px] h-auto p-6 rounded-md bg-white">
+        <h3 class="text-lg font-semibold">Mi información</h3>
+        <p>Soy estudiante de Tecnología de la Computación con pasión por el desarrollo web.</p>
+        <p>Edad: 24 años</p>
+        <p>Ubicación: Santo Domingo Norte</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos" class="mt-20 bg-white p-10 rounded shadow-md max-w-[900px] m-auto text-center">
+    <h2 class="text-xl font-bold mb-6">Mis Proyectos</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+      <div class="border rounded p-4 shadow">
+        <h3 class="font-semibold mb-2">Proyecto 1</h3>
+        <p>Página de portafolio personal con HTML, CSS y Tailwind.</p>
+      </div>
+      <div class="border rounded p-4 shadow">
+        <h3 class="font-semibold mb-2">Proyecto 2</h3>
+        <p>Formulario interactivo con validación y estilos personalizados.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <div id="contacto" class="shadow-xl rounded-lg bg-white max-w-[900px] w-full text-center m-auto mt-16 p-6">
+    <h2 class="text-xl font-bold mb-4">Ponte en contacto conmigo</h2>
+    <form>
+      <label for="nombre" class="block text-left font-medium">Nombre:</label>
+      <input type="text" id="nombre" placeholder="Ingresa tu nombre" required class="border rounded-md p-2 w-full mb-4"/>
+
+      <label for="correo" class="block text-left font-medium">Correo electrónico:</label>
+      <input type="email" id="correo" placeholder="Ingresa tu correo" required class="border rounded-md p-2 w-full mb-4"/>
+
+      <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition">Enviar</button>
+    </form>
+  </div>
+
+  <!-- Redes sociales -->
+  <footer id="pie" class="mt-20 bg-white py-8">
+    <h2 class="text-center mb-4 font-bold text-xl text-gray-700">Mis redes</h2>
+    <div class="container flex justify-center gap-10">
+      <div class="flex flex-col items-center">
+        <img src="317712_code repository_github_repository_resource_icon.png" alt="GitHub" />
+        <span>GitHub</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <img src="5279111_network_fb_social media_facebook_facebook logo_icon.png" alt="Facebook" />
+        <span>Facebook</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <img src="5279112_camera_instagram_social media_instagram logo_icon.png" alt="Instagram" />
+        <span>Instagram</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <img src="5279114_linkedin_network_social network_linkedin logo_icon.svg" alt="LinkedIn" />
+        <span>LinkedIn</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
